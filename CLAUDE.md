@@ -12,7 +12,7 @@ Code generator for GraphAI. Generates boilerplate code and configurations for Gr
 yarn build      # Compile TypeScript (tsc && tsc-alias)
 yarn lint       # Run ESLint (with --fix)
 yarn format     # Format with Prettier
-yarn test       # Run tests (node:test with ts-node)
+yarn test       # Run tests (node:test with tsx)
 ```
 
 ## Architecture
